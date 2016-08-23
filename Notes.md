@@ -1,6 +1,3 @@
-Welcome to the blacklight-dartmouth wiki!
-
-Notes
 
 **To delete all documents from Solr**
 
