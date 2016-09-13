@@ -11,7 +11,7 @@
 
   http://guides.rubyonrails.org/configuring.html#configuring-a-database
 
-**update local gems** 
+**Update local gems** 
 (like the blacklight and blacklight-marc gems)
 
   `bundle update`
