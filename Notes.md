@@ -10,3 +10,7 @@ pg_ctl --help
 **Configuring a Database in RAILS**
 
 http://guides.rubyonrails.org/configuring.html#configuring-a-database
+
+**update local gems (like the blacklight and blacklight-marc gems)
+
+bundle update
