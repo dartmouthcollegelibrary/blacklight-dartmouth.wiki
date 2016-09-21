@@ -9,8 +9,3 @@
 **Configuring a Database in RAILS**
 
   http://guides.rubyonrails.org/configuring.html#configuring-a-database
-
-**Update local gems** 
-(like the blacklight and blacklight-marc gems)
-
-  `bundle update`
