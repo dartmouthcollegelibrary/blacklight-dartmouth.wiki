@@ -1,3 +1,6 @@
+**RAILS cheat sheet**
+
+  http://www.pragtob.info/rails-beginner-cheatsheet/#
 
 **To delete all documents from Solr**
 
