@@ -1,5 +1,17 @@
+**FAQ**
+
+https://wiki.apache.org/solr/FAQ
+
 **To delete all documents from Solr**
 
-  `curl “localhost:8983/solr/blacklight-core/update?stream.body=%3Cdelete%3E%3Cquery%3E%2A%3A%2A%3C%2Fquery%3E%3C%2Fdelete%3E&commit=true”`
+* Go to Solr Admin 
+* choose blacklight-core
+* Documents
+* Request Handler (qt) is set to \update
+* change document type to XML
+* copy in <delete><query>*:*</query></delete>
+* Submit
+* then copy in <commit/>
+* Submit
 
-  `update?stream.body=:&commit=true`
+see https://wiki.apache.org/solr/FAQ#How_can_I_delete_all_documents_from_my_index.3F
