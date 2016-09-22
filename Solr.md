@@ -2,6 +2,10 @@
 
 https://wiki.apache.org/solr/FAQ
 
+**Solr Ref Guides**
+
+https://lucene.apache.org/solr/features.html
+
 **To delete all documents from Solr**
 
 * Go to Solr Admin 
