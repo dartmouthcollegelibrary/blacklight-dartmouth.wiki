@@ -19,3 +19,7 @@ https://lucene.apache.org/solr/features.html
 * Submit
 
 see https://wiki.apache.org/solr/FAQ#How_can_I_delete_all_documents_from_my_index.3F
+
+**URLs to unload and reload Solr cores via curl**
+
+https://www.garysieling.com/blog/url-unload-reload-solr-core-curl
